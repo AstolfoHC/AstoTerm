@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "astoterm-dark",
+  "name": "AstoTerm Dark",
+  "dark": true,
+  "foreground": "#E8E8EA",
+  "background": "#0B0B0D",
+  "cursor": "#E5484D",
+  "selection": "#2A1215",
+  "ansi": ["#17171B", "#E5484D", "#63C98A", "#E7C664", "#6C9EF8", "#C792EA", "#5CCFE6", "#C8C8D0",
+           "#4A4A55", "#FF6B70", "#8BE0AE", "#F4D58D", "#8FB8FF", "#D8AEF5", "#7FE3F2", "#FFFFFF"]
+}

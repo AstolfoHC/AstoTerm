@@ -1,0 +1,17 @@
+AstoTerm is a modern Android terminal built on the Termux engine. It provides a real Linux environment on Android, with a PTY-backed shell, APT packages and the full Termux userland, wrapped in a clean interface inspired by Ptyxis.
+
+Features:
+* Real interactive Linux shell (no simulation)
+* Multiple terminal tabs
+* ANSI 16/256 colors and 24-bit true color
+* Per-session color themes, including Catppuccin Mocha, Dracula, Nord, Tokyo Night, Gruvbox and One Dark
+* Profiles: shell, working directory, theme, font, font size, environment variables and startup command
+* Theme import and export
+* Virtual and hardware keyboard support, extra keys, mouse and text selection
+* Dark, minimal interface with an original icon
+
+AstoTerm is a fork of Termux and currently keeps the Termux package identity to remain compatible with the official bootstrap and package repository. It therefore replaces Termux on the device and cannot be installed alongside it.
+
+AstoTerm is free software, licensed under GPL-3.0. Source code and documentation are available in the project repository.
+
+Note: this is an early prototype and has not yet been validated on all Android devices. Android 7 or later is required.

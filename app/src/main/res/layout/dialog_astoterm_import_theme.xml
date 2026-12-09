@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/astoterm_import_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/astoterm_theme_name_hint"
+        android:inputType="text"
+        android:textColorHint="@color/astoterm_text_muted" />
+
+    <EditText
+        android:id="@+id/astoterm_import_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="monospace"
+        android:gravity="top|start"
+        android:hint="@string/astoterm_import_hint"
+        android:inputType="textMultiLine|textNoSuggestions"
+        android:minLines="8"
+        android:textSize="12sp" />
+
+</LinearLayout>

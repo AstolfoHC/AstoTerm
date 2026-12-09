@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <TextView
+            android:id="@+id/astoterm_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.12"
+            android:text="@string/astoterm_edit"
+            android:textAllCaps="true"
+            android:textColor="@color/astoterm_text"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/astoterm_border" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_profile_name" />
+
+            <EditText
+                android:id="@+id/astoterm_profile_name_input"
+                style="@style/AstoTermFormInput"
+                android:hint="@string/astoterm_profile_name"
+                android:inputType="text" />
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_theme" />
+
+            <TextView
+                android:id="@+id/astoterm_profile_theme_value"
+                style="@style/AstoTermFormInput"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingTop="14dp"
+                android:paddingBottom="14dp" />
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_shell" />
+
+            <EditText
+                android:id="@+id/astoterm_profile_shell_input"
+                style="@style/AstoTermFormInput"
+                android:hint="$PREFIX/bin/zsh"
+                android:inputType="textNoSuggestions" />
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_working_directory" />
+
+            <EditText
+                android:id="@+id/astoterm_profile_cwd_input"
+                style="@style/AstoTermFormInput"
+                android:hint="~/projects"
+                android:inputType="textNoSuggestions" />
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_startup_command" />
+
+            <EditText
+                android:id="@+id/astoterm_profile_startup_input"
+                style="@style/AstoTermFormInput"
+                android:hint="tmux new -A -s main"
+                android:inputType="textNoSuggestions" />
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_font_path" />
+
+            <EditText
+                android:id="@+id/astoterm_profile_font_input"
+                style="@style/AstoTermFormInput"
+                android:hint="~/fonts/JetBrainsMono-Regular.ttf"
+                android:inputType="textNoSuggestions" />
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_font_size" />
+
+            <EditText
+                android:id="@+id/astoterm_profile_font_size_input"
+                style="@style/AstoTermFormInput"
+                android:hint="0"
+                android:inputType="number" />
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_transcript_rows" />
+
+            <EditText
+                android:id="@+id/astoterm_profile_transcript_input"
+                style="@style/AstoTermFormInput"
+                android:hint="0"
+                android:inputType="number" />
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_cursor_color" />
+
+            <EditText
+                android:id="@+id/astoterm_profile_cursor_input"
+                style="@style/AstoTermFormInput"
+                android:hint="#E5484D"
+                android:inputType="textNoSuggestions" />
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_background_color" />
+
+            <EditText
+                android:id="@+id/astoterm_profile_background_input"
+                style="@style/AstoTermFormInput"
+                android:hint="#0B0B0D"
+                android:inputType="textNoSuggestions" />
+
+            <TextView style="@style/AstoTermFormLabel" android:text="@string/astoterm_environment" />
+
+            <EditText
+                android:id="@+id/astoterm_profile_env_input"
+                style="@style/AstoTermFormInput"
+                android:fontFamily="monospace"
+                android:gravity="top|start"
+                android:hint="EDITOR=nvim"
+                android:inputType="textMultiLine|textNoSuggestions"
+                android:minLines="4" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/astoterm_border" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/astoterm_cancel_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/astoterm_cancel"
+            android:textColor="@color/astoterm_text_muted" />
+
+        <Button
+            android:id="@+id/astoterm_save_button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/astoterm_save"
+            android:textColor="@color/astoterm_red" />
+    </LinearLayout>
+
+</LinearLayout>

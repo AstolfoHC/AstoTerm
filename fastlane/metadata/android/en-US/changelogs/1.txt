@@ -1,0 +1,1 @@
+First AstoTerm prototype: real Termux terminal, tabs, per-session themes, seven built-in palettes, profiles, theme import/export and a new dark AstoTerm interface.

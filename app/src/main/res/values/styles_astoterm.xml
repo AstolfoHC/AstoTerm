@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AstoTermFormLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/astoterm_text_muted</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+
+    <style name="AstoTermFormInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:backgroundTint">@color/astoterm_border</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:textColor">@color/astoterm_text</item>
+        <item name="android:textColorHint">@color/astoterm_text_muted</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+</resources>

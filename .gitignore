@@ -1,0 +1,63 @@
+# Built application files
+build/
+release/
+*.apk
+*.aab
+*.so
+.externalNativeBuild
+.cxx
+*.zip
+
+# Gradle
+.gradle/
+gradle-app.setting
+.gradletasknamecache
+
+# Local configuration (SDK path, secrets)
+local.properties
+keystore.properties
+signing.properties
+secrets.properties
+github.properties
+.env
+.env.*
+
+# Signing files: never commit a keystore or a private key
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.signing/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+/captures
+
+# Kotlin
+.kotlin/
+
+# Native build outputs
+obj/
+*.o
+
+# Logs and crash reports
+*.log
+hs_err_pid*
+
+# Vim
+*.swo
+*.swp
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
