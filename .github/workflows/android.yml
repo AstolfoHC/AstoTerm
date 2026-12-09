@@ -50,7 +50,7 @@ jobs:
         run: ./gradlew assembleDebug --console=plain
 
       - name: Upload debug APKs
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: astoterm-debug-apks
           path: app/build/outputs/apk/debug/*.apk
