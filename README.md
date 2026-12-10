@@ -13,7 +13,7 @@
   <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-blue.svg"></a>
   <a href="https://developer.android.com"><img alt="Platform: Android 7+" src="https://img.shields.io/badge/platform-Android%207%2B-green.svg"></a>
   <img alt="Status: prototype" src="https://img.shields.io/badge/status-prototype-orange.svg">
-  <img alt="CI: GitHub Actions" src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white">
+  <a href="https://github.com/AstolfoHC/AstoTerm/actions/workflows/android.yml"><img alt="Android CI" src="https://github.com/AstolfoHC/AstoTerm/actions/workflows/android.yml/badge.svg"></a>
 </p>
 
 AstoTerm is an Android terminal application built on the Termux terminal

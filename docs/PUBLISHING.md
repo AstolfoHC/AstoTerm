@@ -1,8 +1,9 @@
 # Publishing the GitHub repository
 
-This page prepares the initial publication. Nothing here is executed
-automatically: creating a public repository, pushing code or publishing a
-release requires the owner's explicit authorization.
+AstoTerm is published at **https://github.com/AstolfoHC/AstoTerm** under the
+`AstolfoHC` account. This page documents how the publication was prepared and
+how to reproduce it. Creating a public repository, pushing code or publishing
+a release requires the owner's explicit authorization.
 
 ## Owner
 
